@@ -2,7 +2,7 @@
 
 ## Integrantes
 * Aitor Sáez
-* Alejandro Herrero
+* Alejandro Fernández Herrero
 * Alejandro Reyes
 * Changqu
 * Fernando Delgado
