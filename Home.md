@@ -23,7 +23,7 @@ Formacion de subgrupos y asignacion de tareas
 * Pablo Fernández y Javier Ruiz (interactivo)
 * Yanqu y Fernando Delgado (pruebas)
 
-*  Tareas a realizar antes de próxima reunion
+Tareas a realizar antes de la próxima clase
 
 
 
