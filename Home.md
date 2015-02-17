@@ -17,28 +17,30 @@ Reunión inicial y primer contacto con los miembros del equipo
 
 
 ## Acta 17/02/15 
-Asignacion de tareas y formación de subgrupos
+Asignacion de tareas
 
 1. Funcion principal
-	1.1. Conversion de GIFT a JSON	
-	1.2. Conversion de JSON a BBDD ( puede ser directo dependiendo de la tecnologia a usar)
+	* Conversion de GIFT a JSON	
+	* Conversion de JSON a BBDD ( puede ser directo dependiendo de la tecnologia a usar)
 
 2. Generacion de pruebas
 
 3. Documentacion
-	4.1. Documentacion de arquitectura 
-		--> Estructura, modulos,deployment, diseño logico (clases, interfaces,....)
+	* Documentacion de arquitectura 
+		* Estructura, modulos,deployment, diseño logico (clases, interfaces,....)
 
-	4.2. Manual de sistema y usuario
-		--> Caracteristicas del sistema 
-		--> Como se usa
+	* Manual de sistema y usuario
+		* Caracteristicas del sistema 
+		* Como se usa
 
 
 4. Proceso Interactivo
-		--> Indicar nombre de fichero a cargar, tipo de fichero de entrada
-		--> Indicar nombre de fichero de salida, tipo de fichero de salida
-		--> Mostrar por consola los cambios intermedios
+		* Indicar nombre de fichero a cargar, tipo de fichero de entrada
+		* Indicar nombre de fichero de salida, tipo de fichero de salida
+		* Mostrar por consola los cambios intermedios
 
+
+Formación de subgrupos
 * FernandoVigil-Escalera y Aitor Sáez (conversor)
 * Noelia Rico, ALejandro Herrero, Alejandro Reyes (documentación)
 * Pablo Fernández y Javier Ruiz (interactivo)
