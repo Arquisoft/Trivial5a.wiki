@@ -18,13 +18,12 @@ Reunión inicial y primer contacto con los miembros del equipo
 ## Acta 17/02/15 
 Formacion de subgrupos y asignacion de tareas 
 
-1-->Fernando y aitor ( conversor )
-2-->noelia,ALejandro,Alejandro (documentacion )
-3-->pablo y javi (interactivo)
-4-->yanqu y fernando ( pruebas)
+* Fernando y aitor ( conversor )
+* noelia,ALejandro,Alejandro (documentacion )
+* pablo y javi (interactivo)
+* yanqu y fernando ( pruebas)
 
-Tareas a realizar antes de prox reunion
-
+*  Tareas a realizar antes de prox reunion
 
 
 
