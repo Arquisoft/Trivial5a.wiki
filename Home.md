@@ -3,7 +3,7 @@
 ## Integrantes
 * Aitor Sáez
 * Alejandro Fernández Herrero
-* Alejandro Reyes
+* Alejandro Rey Santiago
 * Changqu
 * Fernando Delgado
 * Fernando Vigil-Escalera Caicoya
