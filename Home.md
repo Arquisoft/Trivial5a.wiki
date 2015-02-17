@@ -15,6 +15,7 @@
 Reunión inicial y primer contacto con los miembros del equipo
 
 
+
 ## Acta 17/02/15 
 Formacion de subgrupos y asignacion de tareas 
 
