@@ -36,9 +36,9 @@ _**Asignacion de tareas**_
 
 
 4. Proceso Interactivo
-		* Indicar nombre de fichero a cargar, tipo de fichero de entrada
-		* Indicar nombre de fichero de salida, tipo de fichero de salida
-		* Mostrar por consola los cambios intermedios
+	* Indicar nombre de fichero a cargar, tipo de fichero de entrada
+	* Indicar nombre de fichero de salida, tipo de fichero de salida
+	* Mostrar por consola los cambios intermedios
 
 
 _**Formación de subgrupos**_
@@ -48,6 +48,6 @@ _**Formación de subgrupos**_
 * Pablo Fernández y Javier Ruiz (interactivo)
 * Yanqu y Fernando Delgado (pruebas)
 
-Tareas a realizar antes de la próxima clase
+Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
 
 
