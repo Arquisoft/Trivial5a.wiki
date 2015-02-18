@@ -18,7 +18,7 @@ Reunión inicial y primer contacto con los miembros del equipo
 
 ## Acta 17/02/15 
 
-_**Asignación de tareas**_
+### _**Asignación de tareas**_
 
 1. Función principal
 	* Conversión de GIFT a JSON	
@@ -40,7 +40,7 @@ _**Asignación de tareas**_
 	* Mostrar por consola los cambios intermedios
 
 
-_**Formación de subgrupos**_
+### _**Formación de subgrupos**_
 
 * Fernando Vigil-Escalera y Aitor Sáez (conversor)
 * Noelia Rico, Alejandro Herrero, Alejandro Reyes (documentación)
