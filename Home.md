@@ -1,7 +1,7 @@
 **Bienvenidos a nuestro Wiki del equipo Trivial5a**
 
 ## Integrantes
-* Aitor Sáez **uo227702**
+* Aitor Sáez --- **uo227702**
 * Alejandro Fernández Herrero --- **uo231537**
 * Alejandro Rey Santiago --- **uo233234**
 * Changqu --- **uo232770**
@@ -49,6 +49,5 @@ _**Formación de subgrupos**_
 * Yanqu y Fernando Delgado (pruebas)
 
 Tareas a realizar antes de la próxima clase
-
 
 
