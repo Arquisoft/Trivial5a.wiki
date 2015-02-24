@@ -9,7 +9,7 @@
 * Fernando Vigil-Escalera Caicoya --- **uo196625**
 * Javier Ruiz --- **uo216760**
 * Noelia Rico --- **uo230790**
-* Pablo Fernández
+* Pablo Fernández --- **uo218251**
 
 ## Acta 10/02/15
 Reunión inicial y primer contacto con los miembros del equipo
@@ -49,4 +49,17 @@ Reunión inicial y primer contacto con los miembros del equipo
 
 Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
 
+
+## Acta 24/02/15 
+
+* Revision del trabajo asignado en la reunion pasada
+* Acordar un dia de reunion para integracion final del proyecto
+* Acabar el trabajo que queda
+  * * Documentacion (añadir XML y Consola)
+  * * Parser Formato XML
+  * * Testing
+  * * Temporizador
+  * * formato de salida
+  * * Depuracion por consola
+*Fecha limite : SABADO 28/2/2015
 
