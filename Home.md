@@ -55,11 +55,11 @@ Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
 * Revision del trabajo asignado en la reunion pasada
 * Acordar un dia de reunion para integracion final del proyecto
 * Acabar el trabajo que queda
-  * * Documentacion (añadir XML y Consola)
-  * * Parser Formato XML
-  * * Testing
-  * * Temporizador
-  * * formato de salida
-  * * Depuracion por consola
+  *  Documentacion (añadir XML y Consola)
+  *  Parser Formato XML
+  *  Testing
+  *  Temporizador
+  *  Formato de salida
+  *  Depuracion por consola
 *Fecha limite : SABADO 28/2/2015
 
