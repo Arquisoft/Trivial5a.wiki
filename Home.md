@@ -9,7 +9,7 @@
 * Fernando Vigil-Escalera Caicoya --- **uo196625**
 * Javier Ruiz --- **uo216760**
 * Noelia Rico --- **uo230790**
-* Pablo Fernández --- **uo218251**
+* Pablo Fernández Rodríguez--- **uo218251**
 
 ## Acta 10/02/15
 Reunión inicial y primer contacto con los miembros del equipo
