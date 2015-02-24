@@ -61,5 +61,5 @@ Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
   *  Temporizador
   *  Formato de salida
   *  Depuracion por consola
-*Fecha limite : SABADO 28/2/2015
+* Fecha limite : SABADO 28/2/2015
 
