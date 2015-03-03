@@ -62,3 +62,19 @@ Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
   *  Formato de salida
   *  Depuracion por consola
 * Fecha limite : SABADO 28/2/2015
+
+
+## Acta 03/03/15 
+
+* Lectura de la segunda entrega
+* Asignación de tareas
+     * Administración de usuarios con autentificación - Aitor Sáez y Fernando Vigil-Escalera
+     * Administración de preguntas - Pablo Fernández y Javier Ruiz
+     * Interfaz gráfica - Noelia Rico y Fernando Delgago
+     * Documentación - Alejandro Herrero y Alejandro Rey
+     * Testing y depurabilidad - Changqu
+* Determinar plazos:
+     * Para la próxima clase tener cada uno parte realizada
+
+
+
