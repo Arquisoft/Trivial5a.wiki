@@ -73,6 +73,7 @@ Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
      * Interfaz gráfica - Noelia Rico y Fernando Delgago
      * Documentación - Alejandro Herrero y Alejandro Rey
      * Testing y depurabilidad - Changqu
+     * Administrador de la página Web - Fernando Delgado con la ayuda de todos
 * Determinar plazos:
      * Para la próxima clase tener cada uno parte realizada
 
