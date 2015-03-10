@@ -78,4 +78,12 @@ Intentar llevar realizadas las tareas asignadas antes de la próxima clase.
      * Para la próxima clase tener cada uno parte realizada
 
 
+## Acta 10/03/15 
+
+* Separar los nuevos cambios en una nueva rama "develop"
+* Crear nuevo proyecto llamado game y añadirlo en el porm.xml de la rama master
+* Comando para traer la rama nuevagit pull origin develop
+* Hacer los turnos y las reglas de juego
+* Mejorar la página Web
+
 
