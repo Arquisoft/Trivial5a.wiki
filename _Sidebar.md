@@ -1,15 +1,15 @@
 ### Páginas
 * [Home](Home)
+* Manual de Usuario
+ * [Instalación y verificación de Java](Instalación y verificación de Java)
+ * [Ejecución en consola](Ejecución en consola)
+ * [Ejecución desde Eclipse](Ejecución desde Eclipse)
 * [Actas](Actas)
  * [10/02/15](Acta 10 02 15)
  * [17/02/15](Acta 17 02 15)
  * [24/02/15](Acta 24 02 15)
  * [03/03/15](Acta 03 03 15)
  * [10/03/15](Acta 10 03 15)
-* Manual de Usuario
- * [Instalación y verificación de Java](Instalación y verificación de Java)
- * [Ejecución en consola](Ejecución en consola)
- * [Ejecución desde Eclipse](Ejecución desde Eclipse)
 
 ### Integrantes
 
