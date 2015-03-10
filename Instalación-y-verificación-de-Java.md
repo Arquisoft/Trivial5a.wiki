@@ -15,4 +15,5 @@ Si no se encuentra instálela en el siguiente enlace:
 
 https://www.java.com/es/download/
 
-[Próximo: Ejecución en consola](Ejecución en consola)
+||[Próximo: Ejecución en consola](Ejecución en consola)|
+|---|---|
