@@ -18,7 +18,7 @@
 * [Alejandro Rey Santiago](https://github.com/AlexRey)
 * [Changqu Ye](https://github.com/changqu)
 * [Fernando Delgado](https://github.com/Ikzer)
-* [Fernando Vigil-Escalera Caicoya](https://github.com/FernandoVigil)
+* [Fernando Vigil-Escalera](https://github.com/FernandoVigil)
 * [Javier Ruiz](https://github.com/javierruix)
 * [Noelia Rico](https://github.com/noeliarico)
 * [Pablo Fernández Rodríguez](https://github.com/PabloFernandezRodriguez)
