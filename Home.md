@@ -14,20 +14,7 @@
 ## [Actas](Actas)
 * [Acta 10/02/15](Acta 10 02 15) Reunión inicial.
 * [Acta 17/02/15](Acta 17 02 15) Asignación de tareas y formación de subgrupos.
-
-## Acta 24/02/15 
-
-* Revision del trabajo asignado en la reunion pasada
-* Acordar un dia de reunion para integracion final del proyecto
-* Acabar el trabajo que queda
-  *  Documentacion (añadir XML y Consola)
-  *  Parser Formato XML
-  *  Testing
-  *  Temporizador
-  *  Formato de salida
-  *  Depuracion por consola
-* Fecha limite : SABADO 28/2/2015
-
+* [Acta 24/02/15](Acta 24 02 15) Reivisión del trabajo y próximos pasos.
 
 ## Acta 03/03/15 
 
