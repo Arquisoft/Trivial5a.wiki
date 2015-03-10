@@ -14,28 +14,15 @@
 ## [Actas](Actas)
 * [Acta 10/02/15](Acta 10 02 15) Reunión inicial.
 * [Acta 17/02/15](Acta 17 02 15) Asignación de tareas y formación de subgrupos.
-* [Acta 24/02/15](Acta 24 02 15) Reivisión del trabajo y próximos pasos.
+* [Acta 24/02/15](Acta 24 02 15) Revisión del trabajo y próximos pasos.
+* [Acta 03/03/15](Acta 03 03 15) Asignación de tareas de la segunda entrega.
+* [Acta 10/03/15](Acta 10 03 15) Revisión y cambios en el desarrollo de la segunda entrega.
 
-## Acta 03/03/15 
+## Información útil
+* Instalación de MongoDB: https://github.com/Arquisoft/Trivial5a/blob/master/Documentaci%C3%B3n/Mongodb%20para%20dummies.pdf
+* Instalación del plugin de Cucumber en Eclipse: http://www.toolsqa.com/cucumber/install-cucumber-eclipse-plugin/
 
-* Lectura de la segunda entrega
-* Asignación de tareas
-     * Administración de usuarios con autentificación - Aitor Sáez y Fernando Vigil-Escalera
-     * Administración de preguntas - Pablo Fernández y Javier Ruiz
-     * Interfaz gráfica - Noelia Rico y Fernando Delgago
-     * Documentación - Alejandro Herrero y Alejandro Rey
-     * Testing y depurabilidad - Changqu
-     * Administrador de la página Web - Fernando Delgado con la ayuda de todos
-* Determinar plazos:
-     * Para la próxima clase tener cada uno parte realizada
-
-
-## Acta 10/03/15 
-
-* Separar los nuevos cambios en una nueva rama "develop"
-* Crear nuevo proyecto llamado game y añadirlo en el porm.xml de la rama master
-* Comando para traer la rama nuevagit pull origin develop
-* Hacer los turnos y las reglas de juego
-* Mejorar la página Web
-
-
+## Manual de Usuario
+1. [Instalación y verificación de Java](Instalación y verificación de Java)
+2. [Ejecución en consola](Ejecución en consola)
+3. [Ejecución desde Eclipse](Ejecución desde Eclipse)
