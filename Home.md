@@ -11,10 +11,8 @@
 * Noelia Rico --- **uo230790**
 * Pablo Fernández Rodríguez--- **uo218251**
 
-## Acta 10/02/15
-Reunión inicial y primer contacto con los miembros del equipo
-
-
+## [Actas](Actas)
+* [Acta 10/02/15](Acta 10 02 15)
 
 ## Acta 17/02/15 
 
