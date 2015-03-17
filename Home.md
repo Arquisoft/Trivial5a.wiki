@@ -20,6 +20,7 @@
 * [Acta 24/02/15](Acta 24 02 15) Revisión del trabajo y próximos pasos.
 * [Acta 03/03/15](Acta 03 03 15) Asignación de tareas de la segunda entrega.
 * [Acta 10/03/15](Acta 10 03 15) Revisión y cambios en el desarrollo de la segunda entrega.
+* [Acta 17/03/15](Acta 17 03 15)
 
 ## Información útil
 * Instalación de MongoDB: https://github.com/Arquisoft/Trivial5a/blob/master/Documentaci%C3%B3n/Mongodb%20para%20dummies.pdf
